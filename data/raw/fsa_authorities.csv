@@ -1,0 +1,364 @@
+LocalAuthorityId,LocalAuthorityIdCode,Name,RegionName,EstablishmentCount,SchemeType
+197,760,Aberdeen City,Scotland,2230,2
+198,761,Aberdeenshire,Scotland,2793,2
+277,323,Adur,South East,460,1
+48,062,Amber Valley,East Midlands,1094,1
+334,551,Anglesey,Wales,775,1
+199,762,Angus,Scotland,1060,2
+132,801,Antrim and Newtownabbey,Northern Ireland,1111,1
+133,802,Ards and North Down,Northern Ireland,1297,1
+200,763,Argyll and Bute,Scotland,1284,2
+134,803,"Armagh City, Banbridge and Craigavon",Northern Ireland,1892,1
+278,324,Arun,South East,1341,1
+77,259,Ashfield,East Midlands,1001,1
+249,179,Ashford,South East,1286,1
+35,297,Babergh,East Counties,876,1
+88,501,Barking and Dagenham,London,1494,1
+89,502,Barnet,London,2830,1
+392,401,Barnsley,Yorkshire and Humberside,1875,1
+6,109,Basildon,East Counties,1416,1
+238,131,Basingstoke and Deane,South East,1327,1
+78,260,Bassetlaw,East Midlands,1101,1
+326,857,Bath and North East Somerset,South West,1849,1
+42,701,Bedford,East Counties,1621,1
+138,807,Belfast City,Northern Ireland,3185,1
+90,503,Bexley,London,1812,1
+374,402,Birmingham,West Midlands,10185,1
+56,209,Blaby,East Midlands,682,1
+195,897,Blackburn,North West,1349,1
+196,898,Blackpool,North West,1691,1
+335,552,Blaenau Gwent,Wales,673,1
+49,063,Bolsover,East Midlands,754,1
+176,403,Bolton,North West,2434,1
+63,219,Boston,East Midlands,644,1
+328,872,"Bournemouth, Christchurch and Poole",South West,3613,1
+289,882,Bracknell Forest,South East,808,1
+393,404,Bradford,Yorkshire and Humberside,4703,1
+7,110,Braintree,East Counties,1299,1
+28,227,Breckland,East Counties,1285,1
+91,504,Brent,London,2361,1
+8,111,Brentwood,East Counties,763,1
+336,553,Bridgend,Wales,1366,1
+286,875,Brighton and Hove,South East,2993,1
+324,855,Bristol,South West,4457,1
+29,228,Broadland,East Counties,968,1
+92,505,Bromley,London,2514,1
+355,145,Bromsgrove,West Midlands,748,1
+18,155,Broxbourne,East Counties,901,1
+79,261,Broxtowe,East Midlands,824,1
+229,021,Buckinghamshire,South East,4605,1
+164,196,Burnley,North West,879,1
+177,405,Bury,North West,1263,1
+338,555,Caerphilly,Wales,1559,1
+394,406,Calderdale,Yorkshire and Humberside,1924,1
+1,027,Cambridge City,East Counties,1471,1
+93,506,Camden,London,4311,1
+361,287,Cannock Chase,West Midlands,828,1
+250,180,Canterbury City,South East,1659,1
+339,556,Cardiff,Wales,3531,1
+341,558,Carmarthenshire,Wales,2221,1
+9,112,Castle Point,East Counties,544,1
+136,805,Causeway Coast and Glens,Northern Ireland,1481,1
+43,702,Central Bedfordshire,East Counties,1708,1
+340,557,Ceredigion,Wales,1080,1
+57,210,Charnwood,East Midlands,1494,1
+10,113,Chelmsford,East Counties,1641,1
+310,124,Cheltenham,South West,1077,1
+261,268,Cherwell,South East,1350,1
+191,703,Cheshire East,North West,3139,1
+192,704,Cheshire West and Chester,North West,2997,1
+50,064,Chesterfield,East Midlands,964,1
+279,325,Chichester,South East,1448,1
+165,197,Chorley,North West,1007,1
+95,508,City of London Corporation,London,1854,1
+205,768,Clackmannanshire,Scotland,500,2
+11,114,Colchester,East Counties,1664,1
+228,791,Comhairle nan Eilean Siar (Western Isles),Scotland,586,2
+333,550,Conwy,Wales,1625,1
+322,705,Cornwall,South West,5449,1
+311,125,Cotswold,South West,1111,1
+375,407,Coventry,West Midlands,3029,1
+280,326,Crawley,South East,979,1
+94,507,Croydon,London,3094,1
+158,055,Cumberland,North West,2819,1
+19,156,Dacorum,East Counties,1272,1
+131,874,Darlington,North East,928,1
+251,181,Dartford,South East,1089,1
+342,559,Denbighshire,Wales,1097,1
+84,871,Derby City,East Midlands,2293,1
+55,070,Derbyshire Dales,East Midlands,918,1
+144,813,Derry City and Strabane,Northern Ireland,1372,1
+395,408,Doncaster,Yorkshire and Humberside,2807,1
+305,085,Dorset,South West,5181,1
+252,182,Dover,South East,1208,1
+376,409,Dudley,West Midlands,2741,1
+207,770,Dumfries and Galloway,Scotland,2385,2
+209,772,Dundee City,Scotland,1410,2
+126,706,Durham,North East,4662,1
+96,509,Ealing,London,3940,1
+201,764,East Ayrshire,Scotland,1154,2
+2,028,East Cambridgeshire,East Counties,799,1
+296,072,East Devon,South West,1539,1
+208,771,East Dunbartonshire,Scotland,688,2
+239,132,East Hampshire,South East,1094,1
+20,157,East Hertfordshire,East Counties,1429,1
+64,220,East Lindsey,East Midlands,2417,1
+218,781,East Lothian,Scotland,879,2
+224,787,East Renfrewshire,Scotland,660,2
+402,863,East Riding of Yorkshire,Yorkshire and Humberside,3224,1
+362,288,East Staffordshire,West Midlands,1219,1
+40,302,East Suffolk,East Counties,2502,1
+233,102,Eastbourne,South East,1041,1
+240,133,Eastleigh,South East,995,1
+210,773,Edinburgh (City of),Scotland,5226,2
+266,305,Elmbridge,South East,1116,1
+97,510,Enfield,London,2386,1
+12,115,Epping Forest,East Counties,1084,1
+267,306,Epsom and Ewell,South East,558,1
+51,066,Erewash,East Midlands,940,1
+297,073,Exeter City,South West,1117,1
+211,774,Falkirk,Scotland,1244,2
+241,134,Fareham,South East,809,1
+3,029,Fenland,East Counties,742,1
+147,816,Fermanagh and Omagh,Northern Ireland,1451,1
+212,775,Fife,Scotland,5097,2
+343,560,Flintshire,Wales,1338,1
+256,188,Folkestone and Hythe,South East,1261,1
+312,126,Forest of Dean,South West,823,1
+166,198,Fylde,North West,844,1
+121,410,Gateshead,North East,1646,1
+80,262,Gedling,East Midlands,817,1
+213,776,Glasgow City,Scotland,6721,2
+313,127,Gloucester City,South West,1075,1
+242,135,Gosport,South East,609,1
+253,184,Gravesham,South East,853,1
+30,229,Great Yarmouth,East Counties,1104,1
+98,511,Greenwich,London,2352,1
+268,307,Guildford,South East,1161,1
+337,554,Gwynedd,Wales,2105,1
+99,512,Hackney,London,2284,1
+193,889,Halton,North West,905,1
+100,513,Hammersmith and Fulham,London,2017,1
+58,211,Harborough,East Midlands,768,1
+101,514,Haringey,London,1950,1
+13,116,Harlow,East Counties,698,1
+102,515,Harrow,London,1918,1
+243,136,Hart,South East,638,1
+128,859,Hartlepool,North East,764,1
+234,103,Hastings,South East,922,1
+244,137,Havant,South East,1052,1
+103,516,Havering,London,2056,1
+383,895,Herefordshire,West Midlands,1787,1
+21,158,Hertsmere,East Counties,844,1
+52,067,High Peak,East Midlands,915,1
+214,777,Highland,Scotland,6189,2
+104,517,Hillingdon,London,2251,1
+59,212,Hinckley and Bosworth,East Midlands,941,1
+281,327,Horsham,South East,1364,1
+105,518,Hounslow,London,2379,1
+409,626,Hull and Goole Port,Yorkshire and Humberside,5,1
+405,866,Hull City,Yorkshire and Humberside,2341,1
+4,030,Huntingdonshire,East Counties,1556,1
+167,199,Hyndburn,North West,769,1
+215,778,Inverclyde,Scotland,642,2
+37,299,Ipswich,East Counties,1130,1
+284,867,Isle of Wight,South East,1718,1
+321,336,Isles of Scilly,South West,135,1
+106,519,Islington,London,2672,1
+107,520,Kensington and Chelsea,London,1995,1
+31,230,King's Lynn and West Norfolk,East Counties,1520,1
+108,521,Kingston-Upon-Thames,London,1449,1
+396,411,Kirklees,Yorkshire and Humberside,3856,1
+178,412,Knowsley,North West,838,1
+109,522,Lambeth,London,2701,1
+168,200,Lancaster City,North West,1193,1
+397,413,Leeds,Yorkshire and Humberside,7726,1
+85,878,Leicester City,East Midlands,3512,1
+235,105,Lewes,South East,961,1
+110,523,Lewisham,London,2438,1
+363,289,Lichfield,West Midlands,912,1
+65,221,Lincoln City,East Midlands,1107,1
+140,809,Lisburn and Castlereagh City,Northern Ireland,927,1
+179,414,Liverpool,North West,4534,1
+44,869,Luton,East Counties,1743,1
+254,185,Maidstone,South East,1471,1
+14,117,Maldon,East Counties,683,1
+356,148,Malvern Hills,West Midlands,725,1
+180,415,Manchester,North West,6521,1
+81,263,Mansfield,East Midlands,932,1
+295,896,Medway,South East,2162,1
+60,214,Melton,East Midlands,556,1
+344,561,Merthyr Tydfil,Wales,583,1
+111,524,Merton,London,1600,1
+135,804,Mid and East Antrim,Northern Ireland,1182,1
+298,074,Mid Devon,South West,766,1
+38,300,Mid Suffolk,East Counties,872,1
+282,328,Mid Sussex,South East,1382,1
+142,811,Mid Ulster,Northern Ireland,1389,1
+401,861,Middlesbrough,North East,1172,1
+220,783,Midlothian,Scotland,682,2
+285,870,Milton Keynes,South East,2564,1
+269,308,Mole Valley,South East,737,1
+345,562,Monmouthshire,Wales,1121,1
+221,784,Moray,Scotland,1142,2
+346,563,Neath Port Talbot,Wales,1215,1
+245,138,New Forest,South East,1596,1
+82,264,Newark and Sherwood,East Midlands,1148,1
+122,416,Newcastle Upon Tyne,North East,2751,1
+364,290,Newcastle-Under-Lyme,West Midlands,993,1
+112,525,Newham,London,2719,1
+347,564,Newport,Wales,1403,1
+145,814,"Newry, Mourne and Down",Northern Ireland,1748,1
+202,765,North Ayrshire,Scotland,1360,2
+299,075,North Devon,South West,1502,1
+53,068,North East Derbyshire,East Midlands,829,1
+404,865,North East Lincolnshire,Yorkshire and Humberside,1668,1
+22,159,North Hertfordshire,East Counties,1135,1
+66,222,North Kesteven,East Midlands,965,1
+216,779,North Lanarkshire,Scotland,2695,2
+403,864,North Lincolnshire,Yorkshire and Humberside,1485,1
+32,231,North Norfolk,East Counties,1471,1
+70,235,North Northamptonshire,East Midlands,3083,1
+327,858,North Somerset,South West,1732,1
+123,417,North Tyneside,North East,1505,1
+369,317,North Warwickshire,West Midlands,672,1
+61,215,North West Leicestershire,East Midlands,969,1
+385,250,North Yorkshire,Yorkshire and Humberside,7100,1
+127,707,Northumberland,North East,3521,1
+33,232,Norwich City,East Counties,1609,1
+87,899,Nottingham City,East Midlands,3074,1
+370,318,Nuneaton and Bedworth,West Midlands,921,1
+62,216,Oadby and Wigston,East Midlands,409,1
+181,418,Oldham,North West,1919,1
+222,785,Orkney Islands,Scotland,457,2
+262,269,Oxford City,South East,1514,1
+348,565,Pembrokeshire,Wales,2185,1
+169,201,Pendle,North West,781,1
+223,786,Perth and Kinross,Scotland,1975,2
+45,888,Peterborough City,East Counties,2037,1
+331,891,Plymouth City,South West,1795,1
+287,876,Portsmouth,South East,1788,1
+349,566,Powys,Wales,2580,1
+170,202,Preston,North West,1647,1
+291,884,Reading,South East,1526,1
+113,526,Redbridge,London,2237,1
+129,860,Redcar and Cleveland,North East,1245,1
+357,149,Redditch,West Midlands,496,1
+270,309,Reigate and Banstead,South East,1114,1
+225,788,Renfrewshire,Scotland,1515,2
+350,567,Rhondda Cynon Taf,Wales,2001,1
+171,203,Ribble Valley,North West,662,1
+114,527,Richmond-Upon-Thames,London,1621,1
+408,648,River Tees,North East,3,1
+182,419,Rochdale,North West,1912,1
+15,118,Rochford,East Counties,645,1
+172,204,Rossendale,North West,681,1
+236,106,Rother,South East,1030,1
+398,420,Rotherham,Yorkshire and Humberside,2229,1
+371,319,Rugby,West Midlands,920,1
+271,310,Runnymede,South East,725,1
+83,266,Rushcliffe,East Midlands,917,1
+246,140,Rushmoor,South East,705,1
+86,879,Rutland,East Midlands,468,1
+184,422,Salford,North West,2118,1
+377,423,Sandwell,West Midlands,2793,1
+204,767,Scottish Borders,Scotland,1644,2
+185,424,Sefton,North West,2394,1
+255,187,Sevenoaks,South East,985,1
+399,425,Sheffield,Yorkshire and Humberside,5306,1
+226,789,Shetland Islands,Scotland,277,2
+381,708,Shropshire,West Midlands,3131,1
+292,885,Slough,South East,1043,1
+378,426,Solihull,West Midlands,1431,1
+316,281,Somerset,South West,6180,1
+203,766,South Ayrshire,Scotland,1035,2
+5,032,South Cambridgeshire,East Counties,1328,1
+54,069,South Derbyshire,East Midlands,887,1
+325,856,South Gloucestershire,South West,2170,1
+300,077,South Hams,South West,1081,1
+67,223,South Holland,East Midlands,819,1
+68,224,South Kesteven,East Midlands,1211,1
+217,780,South Lanarkshire,Scotland,2461,2
+34,233,South Norfolk,East Counties,1127,1
+263,270,South Oxfordshire,South East,1287,1
+173,205,South Ribble,North West,830,1
+365,291,South Staffordshire,West Midlands,753,1
+124,427,South Tyneside,North East,1004,1
+288,877,Southampton,South East,1699,1
+46,893,Southend-On-Sea,East Counties,1461,1
+115,528,Southwark,London,3318,1
+272,311,Spelthorne,South East,778,1
+23,160,St Albans City,East Counties,1180,1
+183,421,St Helens,North West,1395,1
+366,292,Stafford,West Midlands,1126,1
+367,293,Staffordshire Moorlands,West Midlands,884,1
+24,161,Stevenage,East Counties,684,1
+227,790,Stirling,Scotland,1260,2
+186,428,Stockport,North West,2725,1
+130,862,Stockton On Tees,North East,1566,1
+382,880,Stoke-On-Trent,West Midlands,2264,1
+372,320,Stratford-on-Avon,West Midlands,1393,1
+314,128,Stroud,South West,1053,1
+125,429,Sunderland,North East,2250,1
+273,312,Surrey Heath,South East,697,1
+116,529,Sutton,London,1324,1
+257,189,Swale,South East,1248,1
+351,568,Swansea,Wales,2439,1
+330,881,Swindon,South West,1651,1
+187,430,Tameside,North West,1722,1
+368,295,Tamworth,West Midlands,574,1
+274,313,Tandridge,South East,700,1
+301,078,Teignbridge,South West,1305,1
+384,900,Telford and Wrekin Council,West Midlands,1511,1
+16,120,Tendring,East Counties,1312,1
+247,142,Test Valley,South East,1062,1
+315,129,Tewkesbury,South West,807,1
+258,190,Thanet,South East,1573,1
+25,162,Three Rivers,East Counties,655,1
+47,894,Thurrock,East Counties,1369,1
+259,191,Tonbridge and Malling,South East,1071,1
+332,892,Torbay,South West,1507,1
+352,569,Torfaen,Wales,806,1
+302,080,Torridge,South West,767,1
+117,530,Tower Hamlets,London,3178,1
+188,431,Trafford,North West,2248,1
+260,192,Tunbridge Wells,South East,1079,1
+17,122,Uttlesford,East Counties,857,1
+353,570,Vale of Glamorgan,Wales,1340,1
+264,271,Vale of White Horse,South East,1069,1
+400,432,Wakefield,Yorkshire and Humberside,3061,1
+379,433,Walsall,West Midlands,2135,1
+118,531,Waltham Forest,London,1977,1
+119,532,Wandsworth,London,2973,1
+194,890,Warrington,North West,1748,1
+373,321,Warwick,West Midlands,1409,1
+26,163,Watford,East Counties,1017,1
+275,314,Waverley,South East,1058,1
+237,107,Wealden,South East,1373,1
+27,164,Welwyn Hatfield,East Counties,785,1
+290,883,West Berkshire,South East,1297,1
+303,081,West Devon,South West,623,1
+206,769,West Dunbartonshire,Scotland,725,2
+174,206,West Lancashire,North West,920,1
+69,225,West Lindsey,East Midlands,897,1
+219,782,West Lothian,Scotland,1161,2
+71,236,West Northamptonshire,East Midlands,3920,1
+265,272,West Oxfordshire,South East,1143,1
+36,298,West Suffolk,East Counties,1484,1
+120,533,Westminster,London,5761,1
+159,056,Westmorland and Furness,North West,3123,1
+189,434,Wigan,North West,2608,1
+323,709,Wiltshire,South West,4289,1
+248,143,Winchester City,South East,1229,1
+293,886,Windsor and Maidenhead,South East,1576,1
+190,435,Wirral,North West,2316,1
+276,315,Woking,South East,796,1
+294,887,Wokingham,South East,1139,1
+380,436,Wolverhampton,West Midlands,2183,1
+358,151,Worcester City,West Midlands,831,1
+283,329,Worthing,South East,1035,1
+354,571,Wrexham,Wales,1215,1
+359,152,Wychavon,West Midlands,1097,1
+175,207,Wyre,North West,1031,1
+360,153,Wyre Forest,West Midlands,743,1
+406,868,York,Yorkshire and Humberside,2201,1

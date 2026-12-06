@@ -1,0 +1,364 @@
+LocalAuthorityId,Name,restaurant_cafe_count
+197,Aberdeen City,504
+198,Aberdeenshire,351
+277,Adur,77
+48,Amber Valley,182
+334,Anglesey,163
+199,Angus,205
+132,Antrim and Newtownabbey,187
+133,Ards and North Down,287
+200,Argyll and Bute,332
+134,"Armagh City, Banbridge and Craigavon",312
+278,Arun,274
+77,Ashfield,139
+249,Ashford,226
+35,Babergh,149
+88,Barking and Dagenham,241
+89,Barnet,623
+392,Barnsley,275
+6,Basildon,246
+238,Basingstoke and Deane,232
+78,Bassetlaw,219
+326,Bath and North East Somerset,417
+42,Bedford,310
+138,Belfast City,897
+90,Bexley,348
+374,Birmingham,2548
+56,Blaby,137
+195,Blackburn,241
+196,Blackpool,325
+335,Blaenau Gwent,68
+49,Bolsover,115
+176,Bolton,515
+63,Boston,111
+328,"Bournemouth, Christchurch and Poole",974
+289,Bracknell Forest,159
+393,Bradford,967
+7,Braintree,227
+28,Breckland,224
+91,Brent,871
+8,Brentwood,133
+336,Bridgend,279
+286,Brighton and Hove,1015
+324,Bristol,1504
+29,Broadland,137
+92,Bromley,741
+355,Bromsgrove,142
+18,Broxbourne,158
+79,Broxtowe,188
+229,Buckinghamshire,907
+164,Burnley,164
+177,Bury,299
+338,Caerphilly,199
+394,Calderdale,505
+1,Cambridge City,498
+93,Camden,1748
+361,Cannock Chase,113
+250,Canterbury City,434
+339,Cardiff,906
+341,Carmarthenshire,413
+9,Castle Point,105
+136,Causeway Coast and Glens,325
+43,Central Bedfordshire,389
+340,Ceredigion,240
+57,Charnwood,286
+10,Chelmsford,389
+310,Cheltenham,316
+261,Cherwell,289
+191,Cheshire East,339
+192,Cheshire West and Chester,737
+50,Chesterfield,159
+279,Chichester,270
+165,Chorley,142
+95,City of London Corporation,911
+205,Clackmannanshire,72
+11,Colchester,536
+228,Comhairle nan Eilean Siar (Western Isles),110
+333,Conwy,312
+322,Cornwall,1655
+311,Cotswold,296
+375,Coventry,565
+280,Crawley,181
+94,Croydon,586
+158,Cumberland,612
+19,Dacorum,248
+131,Darlington,173
+251,Dartford,179
+342,Denbighshire,280
+84,Derby City,342
+55,Derbyshire Dales,240
+144,Derry City and Strabane,242
+395,Doncaster,815
+305,Dorset,950
+252,Dover,247
+376,Dudley,476
+207,Dumfries and Galloway,416
+209,Dundee City,289
+126,Durham,803
+96,Ealing,1003
+201,East Ayrshire,394
+2,East Cambridgeshire,120
+296,East Devon,339
+208,East Dunbartonshire,123
+239,East Hampshire,119
+20,East Hertfordshire,292
+64,East Lindsey,526
+218,East Lothian,172
+224,East Renfrewshire,101
+402,East Riding of Yorkshire,588
+362,East Staffordshire,251
+40,East Suffolk,526
+233,Eastbourne,303
+240,Eastleigh,189
+210,Edinburgh (City of),1988
+266,Elmbridge,274
+97,Enfield,566
+12,Epping Forest,235
+267,Epsom and Ewell,195
+51,Erewash,146
+297,Exeter City,364
+211,Falkirk,344
+241,Fareham,174
+3,Fenland,121
+147,Fermanagh and Omagh,204
+212,Fife,711
+343,Flintshire,235
+256,Folkestone and Hythe,311
+312,Forest of Dean,234
+166,Fylde,200
+121,Gateshead,329
+80,Gedling,123
+213,Glasgow City,2234
+313,Gloucester City,290
+242,Gosport,109
+253,Gravesham,151
+30,Great Yarmouth,241
+98,Greenwich,562
+268,Guildford,270
+337,Gwynedd,519
+99,Hackney,957
+193,Halton,112
+100,Hammersmith and Fulham,802
+58,Harborough,170
+101,Haringey,560
+13,Harlow,130
+102,Harrow,520
+243,Hart,138
+128,Hartlepool,144
+234,Hastings,265
+244,Havant,166
+103,Havering,768
+383,Herefordshire,359
+21,Hertsmere,185
+52,High Peak,206
+214,Highland,716
+104,Hillingdon,619
+59,Hinckley and Bosworth,159
+281,Horsham,205
+105,Hounslow,610
+409,Hull and Goole Port,5
+405,Hull City,434
+4,Huntingdonshire,299
+167,Hyndburn,135
+215,Inverclyde,118
+37,Ipswich,279
+284,Isle of Wight,418
+321,Isles of Scilly,24
+106,Islington,1027
+107,Kensington and Chelsea,974
+31,King's Lynn and West Norfolk,279
+108,Kingston-Upon-Thames,450
+396,Kirklees,621
+178,Knowsley,149
+109,Lambeth,831
+168,Lancaster City,256
+397,Leeds,1963
+85,Leicester City,765
+235,Lewes,202
+110,Lewisham,637
+363,Lichfield,277
+65,Lincoln City,275
+140,Lisburn and Castlereagh City,206
+179,Liverpool,1033
+44,Luton,284
+254,Maidstone,294
+14,Maldon,124
+356,Malvern Hills,119
+180,Manchester,2001
+81,Mansfield,193
+295,Medway,315
+60,Melton,102
+344,Merthyr Tydfil,103
+111,Merton,205
+135,Mid and East Antrim,172
+298,Mid Devon,143
+38,Mid Suffolk,137
+282,Mid Sussex,286
+142,Mid Ulster,254
+401,Middlesbrough,242
+220,Midlothian,181
+285,Milton Keynes,560
+269,Mole Valley,177
+345,Monmouthshire,226
+221,Moray,174
+346,Neath Port Talbot,267
+245,New Forest,284
+82,Newark and Sherwood,263
+122,Newcastle Upon Tyne,905
+364,Newcastle-Under-Lyme,89
+112,Newham,652
+347,Newport,262
+145,"Newry, Mourne and Down",344
+202,North Ayrshire,188
+299,North Devon,355
+53,North East Derbyshire,107
+404,North East Lincolnshire,282
+22,North Hertfordshire,252
+66,North Kesteven,137
+216,North Lanarkshire,323
+403,North Lincolnshire,239
+32,North Norfolk,299
+70,North Northamptonshire,397
+327,North Somerset,313
+123,North Tyneside,301
+369,North Warwickshire,118
+61,North West Leicestershire,327
+385,North Yorkshire,1788
+127,Northumberland,709
+33,Norwich City,449
+87,Nottingham City,604
+370,Nuneaton and Bedworth,204
+62,Oadby and Wigston,80
+181,Oldham,333
+222,Orkney Islands,70
+262,Oxford City,492
+348,Pembrokeshire,431
+169,Pendle,148
+223,Perth and Kinross,379
+45,Peterborough City,327
+331,Plymouth City,462
+287,Portsmouth,439
+349,Powys,474
+170,Preston,320
+291,Reading,382
+113,Redbridge,928
+129,Redcar and Cleveland,261
+357,Redditch,85
+270,Reigate and Banstead,211
+225,Renfrewshire,277
+350,Rhondda Cynon Taf,336
+171,Ribble Valley,113
+114,Richmond-Upon-Thames,411
+408,River Tees,2
+182,Rochdale,250
+15,Rochford,140
+172,Rossendale,120
+236,Rother,250
+398,Rotherham,413
+371,Rugby,185
+271,Runnymede,294
+83,Rushcliffe,228
+246,Rushmoor,228
+86,Rutland,77
+184,Salford,444
+377,Sandwell,488
+204,Scottish Borders,286
+185,Sefton,542
+255,Sevenoaks,170
+399,Sheffield,1471
+226,Shetland Islands,49
+381,Shropshire,742
+292,Slough,175
+378,Solihull,374
+316,Somerset,1112
+203,South Ayrshire,247
+5,South Cambridgeshire,218
+54,South Derbyshire,120
+325,South Gloucestershire,372
+300,South Hams,228
+67,South Holland,128
+68,South Kesteven,197
+217,South Lanarkshire,719
+34,South Norfolk,199
+263,South Oxfordshire,281
+173,South Ribble,238
+365,South Staffordshire,132
+124,South Tyneside,198
+288,Southampton,479
+46,Southend-On-Sea,474
+115,Southwark,963
+272,Spelthorne,175
+23,St Albans City,302
+183,St Helens,220
+366,Stafford,196
+367,Staffordshire Moorlands,170
+24,Stevenage,130
+227,Stirling,187
+186,Stockport,627
+130,Stockton On Tees,233
+382,Stoke-On-Trent,355
+372,Stratford-on-Avon,249
+314,Stroud,212
+125,Sunderland,365
+273,Surrey Heath,148
+116,Sutton,311
+257,Swale,254
+351,Swansea,562
+330,Swindon,316
+187,Tameside,314
+368,Tamworth,93
+274,Tandridge,173
+301,Teignbridge,285
+384,Telford and Wrekin Council,477
+16,Tendring,306
+247,Test Valley,197
+315,Tewkesbury,166
+258,Thanet,454
+25,Three Rivers,122
+47,Thurrock,254
+259,Tonbridge and Malling,182
+332,Torbay,292
+352,Torfaen,118
+302,Torridge,114
+117,Tower Hamlets,1190
+188,Trafford,577
+260,Tunbridge Wells,243
+17,Uttlesford,256
+353,Vale of Glamorgan,283
+264,Vale of White Horse,191
+400,Wakefield,566
+379,Walsall,361
+118,Waltham Forest,600
+119,Wandsworth,671
+194,Warrington,378
+373,Warwick,371
+26,Watford,232
+275,Waverley,222
+237,Wealden,269
+27,Welwyn Hatfield,194
+290,West Berkshire,268
+303,West Devon,103
+206,West Dunbartonshire,139
+174,West Lancashire,204
+69,West Lindsey,132
+219,West Lothian,260
+71,West Northamptonshire,960
+265,West Oxfordshire,249
+36,West Suffolk,322
+120,Westminster,3554
+159,Westmorland and Furness,692
+189,Wigan,935
+323,Wiltshire,677
+248,Winchester City,278
+293,Windsor and Maidenhead,422
+190,Wirral,587
+276,Woking,178
+294,Wokingham,221
+380,Wolverhampton,396
+358,Worcester City,193
+283,Worthing,233
+354,Wrexham,243
+359,Wychavon,189
+175,Wyre,199
+360,Wyre Forest,129
+406,York,598
